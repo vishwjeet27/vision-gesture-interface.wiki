@@ -12,10 +12,10 @@ Welcome to the **Hand Gesture Virtual Controller** engineering wiki. This reposi
 
 ### 2. Signal Processing and Mathematics
 - [Signal Processing and Filtering](Signal-Processing-and-Filtering): Mathematical formulations for scale-invariant distance metrics, Exponential Moving Average (EMA) smoothing, and temporal majority-voting debounce filters.
-- [Active Zone Coordinate Mapping](Active-Zone-Coordinate-Mapping.md): Coordinate transformation algorithms from optical camera space to operating system display resolution.
+- [Active Zone Coordinate Mapping](Active-Zone-Coordinate-Mapping): Coordinate transformation algorithms from optical camera space to operating system display resolution.
 
 ### 3. Engineering Operations and Reference
-- [Configuration and Tuning Guide](Configuration-and-Tuning-Guide.md): Detailed reference of hyperparameters, sensitivity calibration, and operational adjustments.
+- [Configuration and Tuning Guide](Configuration-and-Tuning-Guide): Detailed reference of hyperparameters, sensitivity calibration, and operational adjustments.
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ): Diagnostic workflows for video capture devices, tracking latencies, and operating system fail-safe exceptions.
 
 ---
