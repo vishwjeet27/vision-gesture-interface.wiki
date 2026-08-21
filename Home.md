@@ -16,7 +16,7 @@ Welcome to the **Hand Gesture Virtual Controller** engineering wiki. This reposi
 
 ### 3. Engineering Operations and Reference
 - [Configuration and Tuning Guide](Configuration-and-Tuning-Guide.md): Detailed reference of hyperparameters, sensitivity calibration, and operational adjustments.
-- [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md): Diagnostic workflows for video capture devices, tracking latencies, and operating system fail-safe exceptions.
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ): Diagnostic workflows for video capture devices, tracking latencies, and operating system fail-safe exceptions.
 
 ---
 
