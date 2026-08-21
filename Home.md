@@ -7,7 +7,7 @@ Welcome to the **Hand Gesture Virtual Controller** engineering wiki. This reposi
 ## Documentation Index
 
 ### 1. System Overview and Architecture
-- [System Architecture](System-Architecture.md): Architectural pipeline, component responsibilities, and system sequence flow.
+- [System Architecture](System-Architecture): Architectural pipeline, component responsibilities, and system sequence flow.
 - [Gesture Recognition Engine](Gesture-Recognition-Engine.md): MediaPipe hand landmark taxonomy, geometric heuristics, and state transitions.
 
 ### 2. Signal Processing and Mathematics
