@@ -8,7 +8,7 @@ Welcome to the **Hand Gesture Virtual Controller** engineering wiki. This reposi
 
 ### 1. System Overview and Architecture
 - [System Architecture](System-Architecture): Architectural pipeline, component responsibilities, and system sequence flow.
-- [Gesture Recognition Engine](Gesture-Recognition-Engine.md): MediaPipe hand landmark taxonomy, geometric heuristics, and state transitions.
+- [Gesture Recognition Engine](Gesture-Recognition-Engine): MediaPipe hand landmark taxonomy, geometric heuristics, and state transitions.
 
 ### 2. Signal Processing and Mathematics
 - [Signal Processing and Filtering](Signal-Processing-and-Filtering): Mathematical formulations for scale-invariant distance metrics, Exponential Moving Average (EMA) smoothing, and temporal majority-voting debounce filters.
